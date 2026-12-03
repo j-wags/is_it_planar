@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is It Planar?</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%98%82%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/@rdkit/rdkit@2025.3.4-1.0.0/dist/RDKit_minimal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Is It Planar?</h1>
+  <p class="sub">Trivalent nitrogen in the gas phase: flat, or an umbrella? Reference answers come from the AIMNet2 ML potential; other ML potentials and force fields play along.</p>
+  <div class="controls">
+    <fieldset class="filters">
+      <span class="flabel">Size</span>
+      <label title="7 or fewer heavy atoms"><input type="checkbox" class="filt" id="sz-practice" checked> Practice</label>
+      <label title="Every atom within 5 bonds of the N (or electronically coupled to it)"><input type="checkbox" class="filt" id="sz-intermediate" checked> Intermediate</label>
+      <label title="Drug-like molecules with atoms far from the N"><input type="checkbox" class="filt" id="sz-large"> Large</label>
+    </fieldset>
+    <fieldset class="filters">
+      <span class="flabel">Charge</span>
+      <label><input type="checkbox" class="filt" id="ch-neutral" checked> Neutral</label>
+      <label><input type="checkbox" class="filt" id="ch-charged" checked> Charged</label>
+    </fieldset>
+    <fieldset class="filters">
+      <span class="flabel">Set</span>
+      <label title="Hand-picked teaching cases"><input type="checkbox" class="filt" id="set-teaching" checked> Teaching</label>
+      <label title="Small molecules: drug fragments and enumerated N(R1)(R2)(R3)"><input type="checkbox" class="filt" id="set-small" checked> Small diverse</label>
+      <label title="Molecules from the MiniDrugBank set"><input type="checkbox" class="filt" id="set-druglike" checked> Drug-like</label>
+      <label title="Real drugs and natural products whose N is, or is not, a stereocenter"><input type="checkbox" class="filt" id="set-medchem" checked> Med-chem stereo</label>
+    </fieldset>
+    <label><input type="checkbox" class="filt" id="hard"> Hard mode (ML methods disagree, or force fields get it wrong)</label>
+    <span id="pool-count" class="muted"></span>
+    <button id="reset" class="ghost" title="Clears the scoreboard and lets every molecule come up again">Reset scores</button>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="question">
+    <div class="round"><span id="round-label">Round 1</span> <span id="mol-src" class="pill"></span> <span id="mol-charge" class="pill charge hidden"></span></div>
+    <div class="views">
+      <div class="view2d" id="view2d"></div>
+      <div class="view3d"><div id="view3d"></div><div class="hint">Starting structure (embedded, not optimized). Drag to rotate.</div></div>
+    </div>
+    <p class="prompt">Is the <b class="nlabel">circled N</b> planar in the gas phase?</p>
+    <div class="answers">
+      <button id="btn-planar" class="choice">Planar</button>
+      <button id="btn-pyr" class="choice">Pyramidal</button>
+    </div>
+    <div id="barrier-q" class="hidden">
+      <p class="prompt">How high is the inversion (umbrella-flip) barrier?</p>
+      <div class="violin-wrap">
+        <svg id="violin" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-label="points you would score for each possible true barrier"></svg>
+        <input type="range" id="slider" min="0.1" max="6" step="0.1" value="3">
+        <div class="violin-axis"><span>planar</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6+</span></div>
+        <div class="hint">Band width and color: the points (out of 100) this guess would earn if the true barrier were at that position (green = 100, red = 0). Leftmost slice: the N is actually planar.</div>
+      </div>
+      <div class="readout">
+        <div><span class="big" id="r-barrier"></span> kcal/mol</div>
+        <div>k(298 K) <span class="big" id="r-rate"></span> s⁻¹</div>
+        <div>t½ <span class="big" id="r-half"></span></div>
+      </div>
+      <button id="submit" class="primary">Lock it in</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="reveal">
+    <h2 id="verdict"></h2>
+    <p id="ref-line"></p>
+    <p id="blurb" class="blurb"></p>
+    <div class="reveal-grid">
+      <div>
+        <h3>Energy vs. N height above the plane of its neighbors</h3>
+        <div id="plot"></div>
+      </div>
+      <div>
+        <h3>3D</h3>
+        <div class="toolbar">
+          <button id="animate" class="ghost">▶ Animate umbrella flip</button>
+          <label>Overlay <select id="overlay"></select></label>
+        </div>
+        <div id="view3d-reveal"></div>
+        <div id="flip-controls" class="flip hidden">
+          <button id="flip-play" class="ghost">❚❚ Pause</button>
+          <input type="range" id="flip-frame" min="0" max="30" step="1" value="0">
+          <div id="flip-readout"></div>
+        </div>
+        <div class="hint" id="overlay-hint"></div>
+      </div>
+    </div>
+    <h3>Every method</h3>
+    <table id="table"></table>
+    <p class="footnote">Barrier = E(planar N, rest relaxed) − E(minimum): electronic energy only, no zero-point energy and no tunneling.
+      Scoring: each molecule is out of 100. A "planar" answer, and a planar reference, count as a 0 kcal/mol barrier. Credit falls off linearly with the error in log<sub>10</sub>k and reaches 0 at 2 orders of magnitude (about 2.7 kcal/mol). Barriers above 6 kcal/mol all count as "6+".
+      Rate from the Eyring equation, k = (k<sub>B</sub>T/h)·exp(−ΔE/RT). "Planar" means a barrier under <span id="cutoff"></span> kcal/mol.
+      All force fields except MMFF94 use the same AM1-BCC charges; MMFF94 uses its own charge model.</p>
+    <button id="next" class="primary">Next molecule →</button>
+  </section>
+
+  <aside class="card" id="scoreboard">
+    <h2>Scoreboard</h2>
+    <p class="hint">Every method "answers" with its own barrier and is scored the same way you are.</p>
+    <table id="scores"></table>
+  </aside>
+</main>
+<footer>Built with RDKit.js and 3Dmol.js. Data: MACE-OFF23 (small &amp; medium), AIMNet2, ANI-2x, GFN2-xTB, OpenFF 1.3–3.0-rc1, GAFF 2.11, and MMFF94 (RDKit).</footer>
+<script src="game.js"></script>
+</body>
+</html>

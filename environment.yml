@@ -1,0 +1,24 @@
+name: is-it-planar
+channels:
+  - conda-forge
+dependencies:
+  - python =3.11
+  - openff-toolkit-base
+  - openff-forcefields
+  - openff-interchange-base
+  - openmm
+  - openmmforcefields
+  - ambertools
+  - rdkit
+  - ase
+  - tblite-python
+  - pytorch
+  - torchani
+  - numpy
+  - jupyterlab
+  - nbconvert
+  - matplotlib
+  - pip
+  - pip:
+    - mace-torch
+    - aimnet

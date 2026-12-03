@@ -1,0 +1,2778 @@
+{
+ "c004": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c000": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c003": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c023": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c029": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c010": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c036": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c038": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d003": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d004": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c001": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c002": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c005": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c007": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c008": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c006": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c009": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c011": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c014": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c013": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c012": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c015": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c017": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c016": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c018": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c019": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c020": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c021": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c022": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c024": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c026": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c025": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c027": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c028": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c031": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c032": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c030": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c033": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c035": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c034": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c037": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c039": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c040": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c043": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c041": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c044": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c045": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c046": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c047": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c048": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c049": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c042": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c050": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c051": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c053": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c052": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c055": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c054": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c056": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "c057": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d000": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d001": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d002": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d006": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d007": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d009": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d010": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d005": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d011": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d013": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d008": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d014": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d015": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d016": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d012": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d019": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d018": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d021": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d020": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d022": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d024": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d017": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d026": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d027": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d023": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d025": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d029": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d028": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d032": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d031": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d033": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d034": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d036": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d030": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d037": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d039": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d040": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d038": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d035": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d041": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d044": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d043": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d042": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d045": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d048": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d046": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d047": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d051": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d050": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d049": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d054": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d052": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d056": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d055": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d057": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d053": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d059": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d061": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d060": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d058": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d063": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d062": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d064": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d065": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d066": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d067": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d070": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d069": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d071": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d072": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d074": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d073": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d076": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d068": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d077": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d079": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d078": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d081": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d082": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d083": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d075": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d080": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d085": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d087": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d088": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d086": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d089": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d084": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d091": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d092": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d090": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d095": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d093": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d097": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d098": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d096": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d099": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "d094": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q000": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q001": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q002": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q003": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q004": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q005": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q006": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q008": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q007": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q011": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q010": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q013": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q012": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q014": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q015": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q016": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q017": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q019": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q020": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q018": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q021": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q022": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q009": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q025": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q026": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q024": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q027": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q023": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q030": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q031": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q029": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "q028": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f001": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f000": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f003": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f005": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f004": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f002": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f008": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f009": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f006": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f011": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f012": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f010": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f013": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f014": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f007": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f016": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f017": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f019": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f018": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f021": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f020": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f015": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f023": {
+  "parsley-1.3": "FAILED: - Topology indices (0, 1, 3, 10): names and elements ( O), ( N), ( N), ( H),",
+  "sage-2.0": "FAILED: - Topology indices (0, 1, 3, 10): names and elements ( O), ( N), ( N), ( H),",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f024": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f025": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f022": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f026": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f029": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f030": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f028": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f027": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f031": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f032": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f035": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f034": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f037": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f036": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f033": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f039": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f038": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f040": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f043": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f042": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f041": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f044": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f046": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f047": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f049": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f048": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f045": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f052": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f051": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f053": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f054": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f050": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f057": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f055": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f056": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f059": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f061": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f060": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f058": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f063": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f064": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f062": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f065": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f067": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f069": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f068": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f071": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f072": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f066": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f073": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f070": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f074": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f075": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f078": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f079": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f076": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f080": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f081": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f083": {
+  "parsley-1.3": "FAILED: - Topology indices (4, 3, 7, 8): names and elements ( C), ( N), ( N), ( O),",
+  "sage-2.0": "FAILED: - Topology indices (4, 3, 7, 8): names and elements ( C), ( N), ( N), ( O),",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f077": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f082": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f084": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f085": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f088": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f086": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f087": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f089": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f092": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f090": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f093": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f094": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f095": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f097": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f091": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f098": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f096": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f100": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f101": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f099": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f102": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f103": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f104": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f105": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f106": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f109": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f108": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f107": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f111": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f112": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f113": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f114": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f116": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f115": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f110": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f117": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f119": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "f118": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s001": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s002": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s000": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s004": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s006": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s005": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s007": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s008": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s009": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s010": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s011": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s012": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s014": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s015": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s016": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s003": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s013": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s017": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s018": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s020": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s019": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s021": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s023": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s025": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s026": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s024": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s022": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s029": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s028": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s030": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s031": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s027": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s033": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s032": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s035": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s036": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ },
+ "s034": {
+  "parsley-1.3": "ok",
+  "sage-2.0": "ok",
+  "sage-2.2": "ok",
+  "sage-2.3": "ok",
+  "openff-3.0-rc1": "ok",
+  "gaff2": "ok"
+ }
+}
